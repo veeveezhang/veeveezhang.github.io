@@ -4,10 +4,10 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Vivian
-middle_name: 
+middle_name:
 last_name: Zhang
 contact_note: >
-  Reaching out through email is preferred!
+  Reaching out...
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -72,7 +72,7 @@ al_folio:
     allow_remote_loader: false
   features:
     cv:
-      enabled: true
+      enabled: false
     distill:
       enabled: true
   compat:
